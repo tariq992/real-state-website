@@ -1,42 +1,300 @@
-# A Little Birthday Surprise ❤️
+# 🏡 Aurelia Estates
 
-A cinematic, interactive love-letter website — built as a private digital birthday experience, not a template. Four acts, one continuous emotional arc: anticipation → your story → her beginning → the celebration.
+A modern, premium **real estate website** built with React.js, designed for showcasing luxury properties, real estate agents, property details, and selling services.
 
----
-
-## 1. Project overview
-
-This is a React + Vite single-page site. It opens with a quiet, dark scene that slowly reveals itself, then moves through a real-time countdown, an animated love letter, a scrapbook-style memory gallery, a list of reasons you love her, a deeply emotional "31 August 2005" scene, an interactive birthday cake, a hidden secret message, and a celebratory finale with a replay button.
-
-Every piece of personal content — her name, the letter, the memories, the reasons, the secret message, the final message — lives in **one file**: `src/data/birthdayContent.js`. You never need to touch component code to personalize the site.
-
-The site is mobile-first, works with no photos or music added (it degrades gracefully to elegant placeholders), and respects `prefers-reduced-motion`.
+🔗 **Live Demo:** https://aurelia-realstates.netlify.app/
 
 ---
 
-## 2. Installation
+## ✨ Overview
 
-You'll need [Node.js](https://nodejs.org) 18+ installed.
+**Aurelia Estates** is a responsive real estate platform with a clean, luxury-focused design and smooth user experience.
+
+The website allows visitors to:
+
+* Explore featured properties
+* Search and filter properties
+* View detailed property information
+* Save favorite properties
+* Browse real estate agents
+* Learn about the company
+* Request private property tours
+* Request property valuations
+* Contact the real estate team
+* Navigate seamlessly across multiple pages
+
+The project focuses on **modern UI/UX, responsive design, reusable React components, and client-side routing**.
+
+---
+
+## 🚀 Features
+
+### 🏠 Home Page
+
+* Luxury real estate hero section
+* Buy/Rent property search
+* Property type filtering
+* Featured property listings
+* Company statistics
+* Real estate services section
+* Market/city exploration
+* Selling strategy CTA
+* Client testimonials
+
+### 🔎 Property Search
+
+* Search by city, neighborhood, or address
+* Filter by:
+
+  * Listing type
+  * Property type
+  * Minimum bedrooms
+* Sort properties by:
+
+  * Featured
+  * Price Low to High
+  * Price High to Low
+* Responsive filter panel
+* Empty search state
+
+### 🏘️ Property Details
+
+Each property includes:
+
+* Property images
+* Price
+* Sale/Rent status
+* Location
+* Bedrooms
+* Bathrooms
+* Square footage
+* Parking information
+* Features & amenities
+* Location section
+* Listing advisor information
+* Private tour request form
+* Favorite/save functionality
+
+### ❤️ Favorites
+
+Users can save properties to their favorites directly from property cards and property detail pages.
+
+### 👨‍💼 Agents
+
+* Agent profiles
+* Agent roles
+* Contact phone numbers
+* Responsive agent grid
+
+### 📖 About
+
+* Company story
+* Company values
+* Founding information
+* Service philosophy
+* Market coverage
+
+### 💰 Sell Property
+
+* Dedicated seller landing page
+* Selling process
+* Property valuation form
+* Strategic selling information
+* Confidential valuation CTA
+
+### 📩 Contact
+
+* Contact form
+* Phone contact
+* Email contact
+* Office information
+* Inquiry type selection
+
+### 📱 Responsive Design
+
+The interface is designed to work across:
+
+* 💻 Desktop
+* 💻 Laptop
+* 📱 Mobile
+* 📲 Tablet
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology     | Usage                        |
+| -------------- | ---------------------------- |
+| ⚛️ React.js    | Frontend framework           |
+| 🎨 CSS3        | Styling & responsive UI      |
+| 🧭 React Hooks | State & lifecycle management |
+| 🔗 JavaScript  | Application logic            |
+| 🖼️ Unsplash   | Property & UI imagery        |
+| 🚀 Netlify     | Deployment                   |
+
+---
+
+## 📂 Project Structure
+
+```text
+aurelia-estates/
+│
+├── public/
+│
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   └── ...
+│
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+---
+
+## 🧩 Main Components
+
+The application is structured using reusable React components:
+
+```text
+App
+├── Header
+├── Footer
+├── Home
+├── Properties
+├── PropertyDetails
+├── Agents
+├── About
+├── Sell
+├── Contact
+├── PropertyCard
+├── SectionTitle
+├── PageHero
+└── Toast
+```
+
+---
+
+## 🧭 Client-Side Routing
+
+The project uses **hash-based client-side routing** to handle different pages without requiring a backend routing system.
+
+Available routes include:
+
+```text
+#/
+#/properties
+#/property/:id
+#/agents
+#/about
+#/sell
+#/contact
+```
+
+---
+
+## 🔍 Property Filtering
+
+Property results can be dynamically filtered using:
+
+```text
+Listing Type
+├── All
+├── For Sale
+└── For Rent
+
+Property Type
+├── All
+├── House
+├── Villa
+└── Penthouse
+
+Bedrooms
+├── Any
+├── 2+
+├── 3+
+├── 4+
+└── 5+
+```
+
+Search parameters are also passed through the URL, allowing searches from the homepage to open directly on the properties page.
+
+---
+
+## 💾 State Management
+
+The application uses React's built-in state management:
+
+* `useState`
+* `useEffect`
+* `useMemo`
+
+Examples include:
+
+* Favorite properties
+* Search filters
+* Buy/Rent selection
+* Mobile navigation
+* Toast notifications
+* Property sorting
+
+---
+
+## 🎨 UI/UX Highlights
+
+The design follows a premium real estate aesthetic with:
+
+* Minimal luxury-inspired interface
+* Large property photography
+* Editorial typography
+* Responsive layouts
+* Interactive cards
+* CTA sections
+* Smooth page transitions
+* Mobile navigation
+* Form interactions
+* Consistent spacing and visual hierarchy
+
+---
+
+## ⚡ Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/aurelia-estates.git
+```
+
+### 2. Navigate into the project
+
+```bash
+cd aurelia-estates
+```
+
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-## 3. Run it locally (`npm run dev`)
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-This starts a local dev server (usually at `http://localhost:5173`). Open it in your browser — resize the window or use your browser's device toolbar to check how it looks on mobile.
+The application will be available at the local development URL provided by your Vite setup.
 
-## 4. Build for production (`npm run build`)
+---
+
+## 📦 Build for Production
 
 ```bash
 npm run build
 ```
 
-This creates an optimized `dist/` folder ready to deploy anywhere static. You can preview the production build locally with:
+To preview the production build:
 
 ```bash
 npm run preview
@@ -44,161 +302,64 @@ npm run preview
 
 ---
 
-## 5. How to add photos
+## 🌐 Live Demo
 
-1. Put your photos in `public/images/memories/`.
-2. Name them (or rename them to) `memory-01.jpg` through `memory-06.jpg` — or use any filenames you like, as long as you update the paths in step "Where to edit memories" below.
-3. If you don't add photos, the gallery still works perfectly — it shows a soft gradient placeholder instead of a broken image.
+Experience the live website:
 
-Recommended: portrait-ish photos (roughly 4:5 ratio) look best, since the polaroid frames crop to that shape. Keep each image under ~500KB for fast loading — most phone photos will need resizing/compressing first.
-
-## 6. Where to add music
-
-Put a single audio file at:
-
-```
-public/audio/birthday-song.mp3
-```
-
-The floating music button in the bottom-right corner will automatically start working once the file exists. If there's no file, the button simply doesn't appear — the site never shows an error. The music never autoplays (browsers block this anyway); she has to tap to play it, and it fades in and out smoothly.
+**https://aurelia-realstates.netlify.app/**
 
 ---
 
-## 7. Where to edit everything personal
+## 🔮 Future Improvements
 
-Open **`src/data/birthdayContent.js`**. Everything below is a field in that one file.
+Potential future enhancements include:
 
-### Where to edit her name
-```js
-person: {
-  name: "My Love",       // ← change this
-  ...
-}
-```
-(The name field is available for your own reference — the current copy speaks to her directly rather than printing her name, but you can drop `birthdayContent.person.name` into any text field if you'd like it to appear somewhere.)
-
-### Where to edit the birthday
-```js
-person: {
-  birthDate: "31 August 2005",              // her birth date, shown in Act 3
-  celebrationDate: "2026-08-31T00:00:00",   // the date the countdown counts to
-}
-```
-Use the `YYYY-MM-DDTHH:MM:SS` format for `celebrationDate` — the countdown uses the visitor's own browser clock, so this should be in the timezone you want the "day" to start in.
-
-### Where to edit the letter
-```js
-letter: {
-  title: "My Love,",
-  paragraphs: [
-    "Today isn't just another day.",
-    // add or remove lines freely — each becomes its own animated line
-  ],
-}
-```
-
-### Where to edit memories
-```js
-memories: {
-  items: [
-    {
-      image: "/images/memories/memory-01.jpg",
-      title: "The Beginning",
-      caption: "Where it all started.",
-    },
-    // add, remove, or reorder entries; 4–8 works best for the layout
-  ],
-}
-```
-
-### Where to edit "Things I Love About You"
-```js
-reasons: {
-  items: [
-    { index: "01", title: "Your Smile", description: "..." },
-    // add \n inside a description for a line break, like the "Simply You" card
-  ],
-}
-```
-
-### Where to edit the "31 August 2005" scene
-```js
-birthStory: {
-  lines: [
-    "Somewhere in this world...",
-    "a little girl was born.",
-    // each line appears one at a time, slowly
-  ],
-  closing: "Happy Birthday.",
-}
-```
-
-### Where to edit the secret message
-```js
-secretMessage: {
-  teaser: "I have one more thing to tell you...",
-  lines: [
-    "If I had to choose you again...",
-    // ...
-  ],
-}
-```
-
-### Where to edit the final message
-```js
-finalMessage: {
-  heading: "Happy Birthday, My Love ❤️",
-  dateStamp: "31 • 08 • 2005",
-  lines: [ "Another year of you.", /* ... */ ],
-  signature: "Yours, always. ❤️",
-  replay: "Replay Our Story ↻",
-}
-```
-
-Save the file, refresh your browser, and your changes appear immediately (with `npm run dev` running).
+* 🔐 User authentication
+* 🗄️ MongoDB/database integration
+* 👤 User profiles
+* ❤️ Persistent favorites
+* 🏠 Admin property management
+* ➕ Add/edit/delete properties
+* 📸 Property image uploads
+* 🗺️ Google Maps integration
+* 📧 Real email notifications
+* 📅 Real-time property tour scheduling
+* 💳 Payment integration
+* 🔎 Advanced property search
+* 📊 Admin dashboard
+* ☁️ Cloud image storage
+* 🔗 REST API integration
 
 ---
 
-## 8. Deploying to Vercel
+## 📸 Project Preview
 
-No backend, no environment variables, no configuration needed.
-
-1. Push this project to a GitHub (or GitLab/Bitbucket) repository.
-2. Go to [vercel.com](https://vercel.com), click **Add New → Project**, and import that repository.
-3. Vercel will auto-detect it as a Vite project — leave the default build settings:
-   - **Build command:** `npm run build`
-   - **Output directory:** `dist`
-4. Click **Deploy**. That's it — you'll get a live URL to share.
-
-Alternatively, using the Vercel CLI from this folder:
-
-```bash
-npm install -g vercel
-vercel
-```
+> A premium real estate experience focused on elegant presentation, intuitive property discovery, and modern responsive design.
 
 ---
 
-## Project structure
+## 👨‍💻 Developer
 
-```
-src/
-  components/       All UI pieces — one file per section/effect
-  data/
-    birthdayContent.js   ← all personal text and image paths live here
-  hooks/
-    useCountdown.js       real-time countdown logic
-    useReducedMotion.js   respects OS-level reduced motion setting
-    useAudio.js            play/pause/fade for the music control
-  utils/
-    deviceTier.js          scales particle counts down on weaker devices
-public/
-  images/memories/  ← put her photos here
-  audio/             ← put birthday-song.mp3 here
-```
+**Tariq Mehmood**
 
-## Notes
+Full Stack Developer specializing in:
 
-- If you skip photos and music entirely, the site still works beautifully — nothing breaks, nothing throws a console error.
-- The whole experience respects `prefers-reduced-motion`: if that's enabled on her device, animations become much quieter automatically.
-- Everything is built mobile-first and tested down to a 375px-wide screen.
+* React.js
+* Next.js
+* Node.js
+* Express.js
+* MongoDB
+* Laravel
+* AI Integrations
+* SEO
+* DevOps
+
+🌐 **Portfolio:** https://tariqmehmood.vercel.app/
+
+---
+
+## 📄 License
+
+This project was created for **portfolio and demonstration purposes**.
+
+© 2026 Aurelia Estates. All rights reserved.
